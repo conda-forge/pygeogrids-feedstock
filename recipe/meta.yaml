@@ -1,13 +1,13 @@
 {% set name = "pygeogrids" %}
-{% set version = "0.5.3" %}
+{% set version = "0.6.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/pygeogrids-{{ version }}.tar.gz
-  sha256: 031501903a2890e80dfa7cc50c5499f6f1d1e93e3458888fb1a39cab53c9fded
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/pygeogrids-{{ version }}.tar.gz
+  sha256: 07fc1d4007217d9584cedc6e42b70f68b58ac798d8f0b4e72f86fad7d3fd4129
 
 build:
   noarch: python

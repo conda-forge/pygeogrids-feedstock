@@ -3,11 +3,13 @@ About pygeogrids-feedstock
 
 Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/pygeogrids-feedstock/blob/main/LICENSE.txt)
 
-Home: https://github.com/TUW-GEO/pygeogrids
+Home: https://github.com/TUW-GEO/pygeogrids/
 
-Package license: BSD-3-Clause
+Package license: MIT
 
-Summary: Creation and handling of Discrete Global Grids or Point collections.
+Summary: Module for creation and handling of discrete global grids
+
+Documentation: https://pygeogrids.readthedocs.org/
 
 Current build status
 ====================
